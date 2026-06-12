@@ -1,0 +1,20 @@
+SCREEN_W, SCREEN_H = 400, 400
+FPS      = 60
+FIXED_DT = 1 / 60
+TS       = 30        # tile size in pixels
+ROWS, COLS = 14, 18
+PLAY_COLS  = 13      # visible columns (0..12)
+
+LIGHT_BLUE = (173, 216, 230)
+BLACK      = (  0,   0,   0)
+RED        = (220,   0,   0)
+WHITE      = (255, 255, 255)
+GRAY       = (100, 100, 110)
+DARK_GRAY  = ( 60,  60,  70)
+ORANGE     = (230, 140,  30)
+GREEN      = ( 60, 180,  60)
+DARK_GREEN = ( 30, 120,  30)
+TEAL       = ( 40, 180, 160)
+YELLOW     = (240, 210,  30)
+CRIMSON    = (180,  20,  20)
+GOLD       = (255, 200,   0)
